@@ -1,0 +1,17 @@
+../Core/Src/motor.c:45:6:motor_init	16	static
+../Core/Src/motor.c:62:6:motor_set_calibr	4	static
+../Core/Src/motor.c:69:9:motor_get_calibr	4	static
+../Core/Src/motor.c:73:6:motor_stop	16	static
+../Core/Src/motor.c:78:9:motor_get_state	16	static
+../Core/Src/motor.c:83:9:motor_get_direction	16	static
+../Core/Src/motor.c:88:6:motor_set_div	16	static
+../Core/Src/motor.c:93:10:motor_get_div	16	static
+../Core/Src/motor.c:98:6:motor_set_pos	16	static
+../Core/Src/motor.c:103:6:motor_set_step	16	static
+../Core/Src/motor.c:108:9:motor_get_pos	16	static
+../Core/Src/motor.c:113:6:motor_set_enable	16	static
+../Core/Src/motor.c:117:9:motor_get_enable	4	static
+../Core/Src/motor.c:124:6:motor_state_executor	8	static
+../Core/Src/motor.c:185:6:motor_calibration_executor	8	static
+../Core/Src/motor.c:223:6:motor_routine	8	static
+../Core/Src/motor.c:228:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
